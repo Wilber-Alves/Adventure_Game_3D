@@ -332,5 +332,7 @@ An item destruction script was created and added to the prefab of the object int
 
 (Module 36 submission - Creating a 3D adventure game: Adding Weapons - NOTE: The activity began on August 23th and ended on September 27th.).
 
+## December 17th, 2026
+Creating a 3D adventure game: Changing the character's skin
 
 
