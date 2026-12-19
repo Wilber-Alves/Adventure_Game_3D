@@ -332,7 +332,7 @@ An item destruction script was created and added to the prefab of the object int
 
 (Module 36 submission - Creating a 3D adventure game: Adding Weapons - NOTE: The activity began on August 23th and ended on September 27th.).
 
-## December 17th, 2026
+## December 19th, 2026
 Creating a 3D adventure game: Changing the character's skin
 
-
+In this stage, we begin the adjustments to add an outfit to the character. To do this, a copy of the character's texture was created and recolored green to simulate the new skin. Additionally, a script named `ClothChanger.cs` was developed to manage this change of attire.
